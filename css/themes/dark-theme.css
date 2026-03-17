@@ -1,0 +1,14 @@
+/* Dark Theme - Zinc-950 style (similar to original indigo-white but darker) */
+
+main {
+	background: #1A1A1A;
+	color: #E0E0E0;
+}
+
+.icons-social a {
+	color: #E0E0E0;
+}
+
+.icons-social a:hover i {
+	filter: brightness(1.2);
+}
